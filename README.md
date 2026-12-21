@@ -6,6 +6,8 @@
 
 **Free templates for healthcare, ABA and behavioral health practice administrators:** plan staffing against client demand, track provider licenses and payer enrollment, and prevent claim denials.
 
+<sub>**Published:** December 21, 2026 · **Last reviewed:** December 21, 2026 · **Next review:** January 2027 · Maintained by SCG Healthcare Staffing Solutions</sub>
+
 [Download the Excel workbook](templates/workforce-credentialing-toolkit.xlsx) · [Credentialing tracker (CSV)](templates/provider-credentialing-tracker.csv) · [Revenue cycle & denial prevention checklist](checklists/revenue-cycle-denial-prevention-checklist.md)
 
 Built and maintained by [SCG Healthcare Staffing Solutions](https://scghealthcarestaffing.com/?utm_source=github&utm_medium=referral&utm_campaign=healthcare-workforce-credentialing-templates&utm_content=intro), a nationwide healthcare, ABA and behavioral health recruitment and workforce solutions agency.
@@ -28,6 +30,8 @@ Practice owners, administrators, HR and credentialing coordinators, and billing 
 
 ## Important
 
+These resources are provided for **educational and planning purposes only**. They are not legal, tax, billing, coding, credentialing or regulatory advice, and they do not create a client relationship with SCG.
+
 - General guidance only, not legal, billing, coding or credentialing advice. Payer and state requirements vary. Follow each payer's provider manual and your contracts.
 - **Protect your data:** a completed credentialing tracker contains personal and professional information about your staff. Keep it in a secure internal system with access controls. Never upload a completed copy to a public repository or share it by unsecured email.
 - The templates do not store or transmit data anywhere. They are plain spreadsheet files.
@@ -47,6 +51,14 @@ Practice owners, administrators, HR and credentialing coordinators, and billing 
 | Credentialing, onboarding and payroll support | [HR & Workforce Support](https://scghealthcarestaffing.com/administrative-support?utm_source=github&utm_medium=referral&utm_campaign=healthcare-workforce-credentialing-templates&utm_content=cta) |
 | Workforce strategy, revenue cycle workflows or system selection | [Consulting](https://scghealthcarestaffing.com/consulting?utm_source=github&utm_medium=referral&utm_campaign=healthcare-workforce-credentialing-templates&utm_content=cta) |
 | Clinicians looking for a new role | [Browse open roles](https://scghealthcarestaffing.com/careers?utm_source=github&utm_medium=referral&utm_campaign=healthcare-workforce-credentialing-templates&utm_content=cta) |
+
+## About SCG Healthcare Staffing Solutions
+
+**SCG Healthcare Staffing Solutions** is a nationwide healthcare staffing, recruitment and workforce solutions agency specializing in behavioral health, ABA, nursing, allied health and healthcare technology. We provide permanent placement, temporary and contract staffing, temp-to-hire, payroll administration and customized workforce solutions to employers across the United States, along with clinical, workforce and technology consulting for practices that are starting, growing or improving.
+
+**SCG service for this resource:** [HR & Workforce Support](https://scghealthcarestaffing.com/administrative-support?utm_source=github&utm_medium=referral&utm_campaign=healthcare-workforce-credentialing-templates&utm_content=service): payroll support, onboarding, credentialing support, scheduling and billing follow-up for care teams.
+
+[All free resources](https://scghealthcarestaffing.com/free-resources?utm_source=github&utm_medium=referral&utm_campaign=healthcare-workforce-credentialing-templates&utm_content=about) · [Website](https://scghealthcarestaffing.com/?utm_source=github&utm_medium=referral&utm_campaign=healthcare-workforce-credentialing-templates&utm_content=about) · [Send a hiring request](https://scghealthcarestaffing.com/become-a-client?utm_source=github&utm_medium=referral&utm_campaign=healthcare-workforce-credentialing-templates&utm_content=about#inquiry) · [Book a 30-minute discovery call](https://calendly.com/scghealthcarestaffing/30min?utm_source=github&utm_medium=referral&utm_campaign=healthcare-workforce-credentialing-templates&utm_content=about)
 
 ## License
 
